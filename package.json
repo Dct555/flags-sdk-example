@@ -12,7 +12,7 @@
   },
   "dependencies": {
     "flags": "^4.0.0",
-    "next": "^16.0.10",
+    "next": "^16.2.6",
     "react": "^19.2.1",
     "react-dom": "^19.2.1",
     "@vercel/toolbar": "^0.1.31"
@@ -27,7 +27,7 @@
     "eslint-config-next": "15.1.7",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "turbo": "^2.4.2",
+    "turbo": "^2.9.14",
     "typescript": "^5"
   }
 }
